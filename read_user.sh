@@ -12,6 +12,6 @@
 
 # Array
 
-echo "Enter name : "
-read -a names
+#echo "Enter name : "
+read -a "What is your name ? " names
 echo "Names : ${names[0]} , ${names[1]}"
